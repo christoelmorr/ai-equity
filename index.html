@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Report: Towards an Accessible Inclusive AI (AI2) | HEAL Lab</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1E293B;
+      background-color: #F8FAFC;
+      line-height: 1.65;
+    }
+    header {
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 1rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 4px solid #E31837;
+    }
+    .brand { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: #E31837; }
+    nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover, nav a.active {
+      color: #FFFFFF;
+      border-bottom: 2px solid #E31837;
+      padding-bottom: 2px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.1rem; max-width: 900px; margin: 0 auto 0.75rem; line-height: 1.25; }
+    .hero p.subtitle { color: #CBD5E1; font-size: 1.05rem; max-width: 780px; margin: 0 auto 1.5rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1.25rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: opacity 0.2s ease;
+    }
+    .btn-primary { background: #E31837; color: #FFFFFF; }
+    .btn-secondary { background: transparent; color: #FFFFFF; border: 1.5px solid #94A3B8; }
+    .btn:hover { opacity: 0.9; }
+    .container { max-width: 1050px; margin: 2rem auto; padding: 0 1.5rem; }
+    .card {
+      background: #FFFFFF;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+      border-left: 4px solid #E31837;
+    }
+    .card h2 { color: #0F172A; font-size: 1.4rem; margin-bottom: 1rem; }
+    .card h3 { color: #1E293B; font-size: 1.1rem; margin: 1.25rem 0 0.5rem; }
+    .authors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .author-box { background: #F1F5F9; padding: 1rem; border-radius: 6px; font-size: 0.9rem; }
+    .author-box strong { display: block; color: #0F172A; font-size: 1rem; }
+    .author-box a { color: #E31837; text-decoration: none; }
+    ul.key-messages { padding-left: 1.25rem; margin-top: 0.5rem; }
+    ul.key-messages li { margin-bottom: 0.75rem; }
+    .pdf-wrapper {
+      background: #FFFFFF;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+      margin-bottom: 2rem;
+    }
+    .pdf-frame { width: 100%; height: 750px; border: 1px solid #CBD5E1; border-radius: 6px; }
+    footer { background: #0F172A; color: #CBD5E1; text-align: center; padding: 2rem 1.5rem; font-size: 0.9rem; margin-top: 3rem; }
+    footer a { color: #F8FAFC; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">HEAL Lab <span>|</span> York University</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="full_report.html" class="active">Full Report</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Towards an Accessible Inclusive Artificial Intelligence (AI2)</h1>
+    <p class="subtitle">Final Report &mdash; Funded by the Social Sciences and Humanities Research Council (SSHRC) in partnership with Genome Canada (26 Pages)</p>
+    <div class="btn-group">
+      <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1UAmKABhPwIxBvhPFesjLq0V2879_c9HW" target="_blank" rel="noopener">Download Full PDF (26 Pages)</a>
+      <a class="btn btn-secondary" href="#pdf-viewer">View PDF Inline</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="card">
+      <h2>Research Team</h2>
+      <div class="authors-grid">
+        <div class="author-box">
+          <strong>Christo El Morr</strong>
+          Professor of Health Informatics, School of Health Policy and Management, York University<br />
+          <a href="mailto:elmorr@yorku.ca">elmorr@yorku.ca</a>
+        </div>
+        <div class="author-box">
+          <strong>Rachel da Silveira Gorman</strong>
+          Associate Professor of Critical Disability Studies, School of Health Policy and Management, York University<br />
+          <a href="mailto:gorman@yorku.ca">gorman@yorku.ca</a>
+        </div>
+        <div class="author-box">
+          <strong>Yahya El-Lahib</strong>
+          Associate Professor, Faculty of Social Work, University of Calgary<br />
+          <a href="mailto:yellahib@ucalgary.ca">yellahib@ucalgary.ca</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Executive Summary</h2>
+      <h3>Background &amp; Objectives</h3>
+      <p>Artificial intelligence (AI) and machine learning models learn from pre-existing data to make predictions, but they can perpetuate and exacerbate biases against marginalized groups, including people with disabilities. While researchers have started examining biases in AI across business, politics, and healthcare, assessments of AI bias towards people with disabilities remain scarce. This project assesses AI use for people with disabilities, its current advantages, and its challenges to support future research agendas, practices, and policies.</p>
+
+      <h3>Key Findings</h3>
+      <ul class="key-messages">
+        <li><strong>AI, Disability, and Accessibility:</strong> Current AI research is heavily dominated by a medical model of disability, with an absence of disability justice approaches. Only 2 out of 35 reviewed disability-focused AI studies (5.71%) meaningfully addressed disability justice issues.</li>
+        <li><strong>Data Justice &amp; Co-Design:</strong> Building on Linnet Taylor's three pillars (visibility, engagement with technology, and non-discrimination), the report emphasizes moving past extractive, tokenizing co-design toward anti-racist, anti-colonial, and disability justice-informed design practices.</li>
+        <li><strong>Disability Justice Framework for AI:</strong> Addressing ableism in AI requires decentering purely technical metrics of efficiency and cost-benefit analysis, centering the social realities of disabled people, and establishing protective legislation and accountability.</li>
+      </ul>
+
+      <h3>Key Messages</h3>
+      <ul class="key-messages">
+        <li>Research and development in AI must be multi/trans-disciplinary and include people with disabilities as partners&mdash;it cannot be left solely to engineers.</li>
+        <li>Labour-based and feminist design justice approaches with and for the Global South can support more justice-oriented data practices and outcomes.</li>
+        <li>Nuanced policies governing AI production, use, and consumption must account for socio-political and economic implications beyond efficiency and effectiveness.</li>
+      </ul>
+    </section>
+
+    <section class="pdf-wrapper" id="pdf-viewer">
+      <h2 style="color:#0F172A; font-size:1.3rem; margin:0.5rem 0 1rem 0.5rem;">Embedded PDF Viewer</h2>
+      <iframe
+        class="pdf-frame"
+        src="https://drive.google.com/file/d/1UAmKABhPwIxBvhPFesjLq0V2879_c9HW/preview"
+        title="Towards an Accessible Inclusive Artificial Intelligence (AI2) Final Report PDF"
+      >
+        Your browser does not support inline PDF viewing. Please
+        <a href="https://drive.google.com/uc?export=download&id=1UAmKABhPwIxBvhPFesjLq0V2879_c9HW" target="_blank" rel="noopener">download the PDF here</a>.
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Health Equity and AI Lab (HEAL Lab)</strong> &middot; School of Health Policy and Management, York University, Toronto, ON, Canada</p>
+    <p style="margin-top:0.5rem;">&copy; 2026 HEAL Lab | <a href="mailto:elmorr@yorku.ca">elmorr@yorku.ca</a></p>
+  </footer>
+</body>
+</html>
